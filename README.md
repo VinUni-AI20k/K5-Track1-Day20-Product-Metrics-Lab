@@ -14,7 +14,7 @@
 |---|---|
 | **Làm** | Theo cặp 2 người, trên lớp, khoảng 3 giờ, 4 chặng |
 | **Nộp** | Link repo `K5-Track1-Day20-TênNhóm` của cặp, ở bài **"Lab Submission: Nộp link repo GitHub"** cuối ngày 20 trên LMS. Mỗi người nộp cùng một link |
-| **Hạn** | **23:59 thứ Sáu, 4/12/2026** |
+| **Hạn** | **23:59 thứ Sáu, 4/12/2026 (giờ Việt Nam)** |
 | **App** | [preclass-online.com](https://preclass-online.com/), đăng nhập bằng tài khoản Preclass của bạn |
 | **Chấm** | Lựa chọn ở các ngã rẽ, kiểm chứng, và phần bảo vệ 5 phút. Không chấm việc ra số nhanh |
 
@@ -26,7 +26,7 @@
    - Tên: `K5-Track1-Day20-TênNhóm` (không dấu, không cách, ví dụ `K5-Track1-Day20-NhomAnBinh`);
    - Để **Public**.
 3. Trong repo vừa tạo, vào **Settings → Collaborators**, mời bạn còn lại.
-4. Hai bạn clone repo của cặp về máy, điền `work/TEAM.md`, rồi làm [Chặng 1](docs/1-understand-product.md).
+4. Hai bạn clone repo của cặp về máy, điền [TEAM.md](TEAM.md) và [phân công chi tiết](work/TEAM.md), rồi làm [Chặng 1](docs/1-understand-product.md).
 
 Chưa quen GitHub? Bấm **Code → Download ZIP** ở repo lớp để làm trước trên máy. Cuối cùng vẫn phải đưa bài lên repo của cặp để nộp link.
 
@@ -49,9 +49,11 @@ Chưa quen GitHub? Bấm **Code → Download ZIP** ở repo lớp để làm tr�
 | [**3 · Gắn nhãn log chat**](docs/3-chat-labeling.md) | Bộ nhãn có sẵn; **gắn tay 30 tin, không dùng AI**; tự dựng bộ nhãn thứ hai; chạy model trên 300 tin; đo độ khớp | khoảng 45' |
 | [**4 · Phân nhóm, pro user, trả lời sếp**](docs/4-segments-and-pro-users.md) | Chia nhóm theo mức chủ động (số đếm hành vi); đọc kỹ 4 pro user để xem có sâu không; trả lời câu hỏi của sếp | khoảng 30' |
 
-**Cả bài làm trên lớp,** tổng khoảng 3 giờ. Hai người trong cặp chia việc để chạy song song. Chưa xong trong giờ thì cặp tự sắp xếp làm tiếp, miễn nộp đúng hạn: **23:59 thứ Sáu, 4/12/2026**.
+**Cả bài làm trên lớp,** tổng khoảng 3 giờ. Hai người trong cặp chia việc để chạy song song. Chưa xong trong giờ thì cặp tự sắp xếp làm tiếp, miễn nộp đúng hạn: **23:59 thứ Sáu, 4/12/2026 (giờ Việt Nam)**.
 
 Mỗi chặng kết thúc bằng một **gate**: một ô tự kiểm. Qua gate thì đi tiếp; chưa qua thì quay lại hoặc hỏi coach.
+
+[Xem checkpoint từng chặng](CHECKPOINTS.md) · [Cách nộp bài](SUBMISSION.md) · [Rubric](RUBRIC.md) · [Quy định](RULES.md).
 
 ## Data
 
@@ -73,11 +75,12 @@ Bài này **không chấm việc bạn có ra số hay không**: AI ra số rấ
 
 ## Bài nộp
 
-Repo **`K5-Track1-Day20-TênNhóm`** (tên không dấu, không cách, ví dụ `K5-Track1-Day20-NhomAnBinh`). Nộp link repo ở bài **"Lab Submission: Nộp link repo GitHub"** cuối ngày 20 trên LMS; mỗi người trong cặp nộp cùng một link. **Hạn: 23:59 thứ Sáu, 4/12/2026.**
+Repo **`K5-Track1-Day20-TênNhóm`** (tên không dấu, không cách, ví dụ `K5-Track1-Day20-NhomAnBinh`). Nộp link repo ở bài **"Lab Submission: Nộp link repo GitHub"** cuối ngày 20 trên LMS; mỗi người trong cặp nộp cùng một link. **Hạn: 23:59 thứ Sáu, 4/12/2026 (giờ Việt Nam).**
 
 ```
 K5-Track1-Day20-TênNhóm/
 ├── README.md                   ← để nguyên đề bài này (hoặc thay bằng giới thiệu nhóm)
+├── TEAM.md                     ← thành viên và đóng góp cá nhân
 ├── docs/                       ← hướng dẫn, không cần sửa
 ├── data/                       ← data của lab, có sẵn; không sửa
 └── work/                       ← BÀI NỘP
@@ -157,3 +160,7 @@ Coach sẽ:
 **Cách chấm phần ngã rẽ:**
 - Chọn khác đáp án của coach **không bị trừ**, miễn là bạn nói rõ có những cách nào, số đổi ra sao, và vì sao chọn.
 - Bị trừ khi không thấy ngã rẽ: chỉ đưa một con số mà không biết còn cách tính khác.
+
+## Góp ý bài lab (30 giây)
+
+Mở [form góp ý K5](https://docs.google.com/forms/d/e/1FAIpQLSd8Mh7YkGEn-hnaePgbli4KqJ8-rkzCrFOIjr3YyCcrDs1UHA/viewform?usp=publish-editor), chọn **Track 1** rồi chọn **L3 · Day20**. Bạn có thể ghi phần hướng dẫn còn khó hiểu hoặc điều muốn cải thiện. Form không yêu cầu email, họ tên hoặc MSSV.
